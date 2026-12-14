@@ -7,13 +7,13 @@
   <img src="https://img.shields.io/badge/Full--Stack-Developer-6EC1E4?style=for-the-badge" alt="Full-Stack Developer" />
   <img src="https://img.shields.io/badge/MERN-Stack-2ea44f?style=for-the-badge" alt="MERN Stack" />
   <img src="https://img.shields.io/badge/AI--Integrated-Builder-8A2BE2?style=for-the-badge" alt="AI-Integrated Builder" />
-  <img src="https://img.shields.io/badge/Open%20to-Internships-orange?style=for-the-badge" alt="Open to Internships" />
+  <img src="https://img.shields.io/badge/Open%20to-Full--Stack%20%2F%20SDE%20Roles-orange?style=for-the-badge" alt="Open to Full-Stack / SDE roles" />
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=RAmPAtel007&label=Profile%20views&color=6EC1E4&style=flat-square" alt="Profile views" />
   <a href="https://www.linkedin.com/in/ram-patel-8a9346285"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:codewizard0007@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:ram.patel.8610@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Based%20in-Indore,%20India-1f6feb?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
 </p>
 
@@ -26,11 +26,13 @@ I'm **Ram** — a Computer Science engineering student and full-stack developer 
 real-world problems into working software. I care about the **why** behind the code:
 clean architecture, thoughtful UX, and products that people can actually use.
 
-- 🔭 **Currently building** — production SaaS at **[ShipCube](https://shipcube.com)** (Clockie — a multi-tenant HR platform), plus my own products like [**Tribal Mart**](https://github.com/RAmPAtel007/Tribal-Mart-V2) (a MERN + AI marketplace)
+- 🔭 **Shipped** — two production SaaS products as a Full-Stack Developer Intern at **[ShipCube](https://shipcube.com)** (May–Nov 2026): **Clockie** (100+ active users, first paying customer) and the **Outreach Hub** (200,000+ emails sent)
+- 🧪 **Live builds** — [OneAtlas](https://oneatlas-silk.vercel.app), [Event Ticket Booking](https://event-ticket-booking-af80.onrender.com) and [Tokenwise](https://tokenwise-puce.vercel.app): full-stack prototypes you can click through, with tests and CI
 - 🧠 **Focused on** — backend architecture, REST API design, and applied AI (LLM-powered features)
 - 🌱 **Sharpening** — Data Structures & Algorithms and System Design
-- 🎓 **B.Tech in Computer Science** — Acropolis Institute of Technology and Research, Indore
-- 🤝 **Open to** — Software Engineering internships & collaboration on interesting projects
+- 🎓 **B.Tech in Computer Science** — Acropolis Institute of Technology and Research, Indore · **CGPA 8.23** · class topper (semesters 4 & 5)
+- 🏆 **Best Project** among 100+ entries — Civil War 2.0 (Computer Society of India, AITR), 2026
+- 🤝 **Open to** — Full-Stack / SDE roles & collaboration on interesting projects
 - ⚡ **Motto** — *build solutions, not just code*
 
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -38,7 +40,7 @@ clean architecture, thoughtful UX, and products that people can actually use.
 <!-- ═══════════════════════════ PROFESSIONAL WORK ═══════════════════════════ -->
 <p align="center"><img src="assets/title-work.svg" width="620" alt="Professional Work" /></p>
 
-> Production SaaS built with the **[ShipCube](https://shipcube.com)** team, where I'm one of the top contributors — both are **live, in-production products**.
+> Production SaaS built with the **[ShipCube](https://shipcube.com)** team during my internship (May–Nov 2026), where I was one of the top contributors — both are **live, in-production products**.
 
 <table>
 <tr>
@@ -51,17 +53,21 @@ free-trial → subscription gating, installable as a **PWA** with push notificat
 
 `Next.js 16` · `TypeScript` · `Firebase` · `Tailwind` · `Stripe`
 
+**100+ active users · first paying customer on Stripe · 4-role RBAC**
+
 **Core contributor — 365 commits** &nbsp;·&nbsp; [**`▶ Live`**](https://clockie.ai) &nbsp;·&nbsp; `🔒 private repo`
 
 </td>
 <td width="50%" valign="top">
 
 ### 📣 [ShipCube OutreachHub](https://outreachhub.shipcubeai.com) &nbsp;<sub>`▶ Live`</sub>
-An **AI-powered, multi-agent outreach & marketing-automation platform** on Google Cloud —
-automated research analysis and personalized outreach generation with **Vertex AI Gemini**,
-orchestrated via Cloud Scheduler with full reporting.
+An **AI-assisted B2B outreach engine** on Google Cloud — Playwright + **Vertex AI Gemini**
+prospect research, tailored email drafting, SMTP rotation with IMAP reply capture, and replies
+classified into sales opportunities.
 
-`Python` · `Flask` · `PostgreSQL` · `Vertex AI Gemini` · `GCP` · `SQLAlchemy`
+`React 18` · `TypeScript` · `Node.js` · `PostgreSQL` · `Vertex AI Gemini` · `Cloud Run`
+
+**200,000+ emails · 16 tenants · 1.5M-record PostgreSQL**
 
 **Core contributor — 283 commits** &nbsp;·&nbsp; [**`▶ Live`**](https://outreachhub.shipcubeai.com) &nbsp;·&nbsp; `🔒 private repo`
 
@@ -73,10 +79,54 @@ orchestrated via Cloud Scheduler with full reporting.
 
 <!-- ═══════════════════════════ FEATURED PROJECTS ═══════════════════════════ -->
 <p align="center"><img src="assets/title-projects.svg" width="620" alt="Featured Projects" /></p>
-<p align="center"><i>Personal builds & hackathon projects</i></p>
+<p align="center"><i>Live builds, personal projects & hackathon work</i></p>
 
 <table>
 <tr>
+<td width="50%" valign="top">
+
+### 🧭 [OneAtlas](https://oneatlas-silk.vercel.app) &nbsp;<sub>`▶ Live`</sub>
+Discover and compare **AI models across labs and providers** — specs, pricing, benchmarks and where
+to run them, synced daily from public sources. Includes a workload cost calculator, a price-vs-intelligence
+Pareto chart and a documented **public REST API**.
+
+`Next.js 16` · `PostgreSQL` · `Prisma` · `Zod` · `Recharts`
+
+**600+ models · 300+ providers · 20 benchmark leaderboards**
+
+[**`▶ Live`**](https://oneatlas-silk.vercel.app) · [**`</> Code`**](https://github.com/RAmPAtel007/oneatlas) · [**`📘 API docs`**](https://oneatlas-silk.vercel.app/api-docs)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎟️ [Event Ticket Booking](https://event-ticket-booking-af80.onrender.com) &nbsp;<sub>`▶ Live`</sub>
+A full-stack booking app **built test-first**: browse and search events, book seats and manage
+bookings, while admins create and edit events. A TypeScript/Express REST API on PostgreSQL with a
+React + Tailwind SPA.
+
+`TypeScript` · `Express` · `PostgreSQL` · `React` · `Tailwind`
+
+**680 tests · 95–99% coverage · concurrency tests prove seats can't be oversold**
+
+[**`▶ Live`**](https://event-ticket-booking-af80.onrender.com) · [**`</> Code`**](https://github.com/RAmPAtel007/event-ticket-booking-system) &nbsp;<sub>free hosting — the first load can take a minute</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🪙 [Tokenwise](https://tokenwise-puce.vercel.app) &nbsp;<sub>`▶ Live`</sub>
+An **AI model explorer & cost simulator** — turns per-token prices into the monthly bill for a real
+workload, then lets you filter, duel models and simulate a pick. Price reports go through a
+moderation queue with full price history.
+
+`Next.js 16` · `SQLite / libSQL` · `Zod` · `Vitest` · `Playwright`
+
+**76 tests · axe accessibility scan on every page · ⌘K command palette**
+
+[**`▶ Live`**](https://tokenwise-puce.vercel.app) · [**`</> Code`**](https://github.com/RAmPAtel007/tokenwise)
+
+</td>
 <td width="50%" valign="top">
 
 ### 🪔 [Tribal Mart](https://github.com/RAmPAtel007/Tribal-Mart-V2)
@@ -89,6 +139,8 @@ reach the world — plus a Hindi/English switcher and **Saathi**, a Gemini-power
 [**`</> Code`**](https://github.com/RAmPAtel007/Tribal-Mart-V2)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🛰️ [AirGuard AI](https://github.com/RAmPAtel007/ET-AI)
@@ -99,6 +151,17 @@ forecast, and auto-generated **GRAP enforcement orders**.
 `Python` · `Flask` · `MapLibre GL` · `Google Gemini`
 
 [**`</> Code`**](https://github.com/RAmPAtel007/ET-AI)
+
+</td>
+<td width="50%" valign="top">
+
+### 💹 [FinanceAI Dashboard](https://github.com/RAmPAtel007/finance-dashboard)
+A premium personal-finance dashboard with interactive charts, AI insights, and role-based access —
+backed by a clean **layered REST API** (JWT auth, RBAC, Zod validation) built as a separate service.
+
+`React` · `Vite` · `Recharts` · `Node/Express` · `SQLite` · `JWT`
+
+[**`▶ Live`**](https://finance-dashboard-ashy-zeta.vercel.app) · [**`</> Web`**](https://github.com/RAmPAtel007/finance-dashboard) · [**`⚙ API`**](https://github.com/RAmPAtel007/finance-backend)
 
 </td>
 </tr>
@@ -117,19 +180,6 @@ score. Ships with CI/CD and an MIT license.
 </td>
 <td width="50%" valign="top">
 
-### 💹 [FinanceAI Dashboard](https://github.com/RAmPAtel007/finance-dashboard)
-A premium personal-finance dashboard with interactive charts, AI insights, and role-based access —
-backed by a clean **layered REST API** (JWT auth, RBAC, Zod validation) built as a separate service.
-
-`React` · `Vite` · `Recharts` · `Node/Express` · `SQLite` · `JWT`
-
-[**`▶ Live`**](https://finance-dashboard-ashy-zeta.vercel.app) · [**`</> Web`**](https://github.com/RAmPAtel007/finance-dashboard) · [**`⚙ API`**](https://github.com/RAmPAtel007/finance-backend)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### 📈 [Order → Net Positions](https://github.com/RAmPAtel007/order-position-system)
 A two-service trading pipeline: one service streams & validates order updates at a capped rate, the
 other applies them to **idempotent in-memory net positions** served over HTTP. A clean study in
@@ -138,17 +188,6 @@ event processing & service design.
 `Python` · `REST` · `Event Streaming` · `Systems Design`
 
 [**`</> Code`**](https://github.com/RAmPAtel007/order-position-system)
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡️ [AI Fraud Detection](https://github.com/RAmPAtel007/ai-fraud-detection-insurance)
-A TypeScript web app exploring **AI-assisted insurance fraud detection** — flagging suspicious
-claims through a modern, data-driven interface.
-
-`TypeScript` · `React` · `AI/ML`
-
-[**`</> Code`**](https://github.com/RAmPAtel007/ai-fraud-detection-insurance)
 
 </td>
 </tr>
@@ -214,7 +253,7 @@ claims through a modern, data-driven interface.
   <a href="https://www.linkedin.com/in/ram-patel-8a9346285" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:codewizard0007@gmail.com" target="_blank">
+  <a href="mailto:ram.patel.8610@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://github.com/RAmPAtel007" target="_blank">
@@ -222,7 +261,7 @@ claims through a modern, data-driven interface.
   </a>
 </p>
 
-<p align="center"><i>💡 Open to internships, freelance builds, and collaborating on projects that solve real problems. Let's build something.</i></p>
+<p align="center"><i>💡 Open to Full-Stack / SDE roles, freelance builds, and collaborating on projects that solve real problems. Let's build something.</i></p>
 
 <!-- ═══════════════════════════ ANIMATED FOOTER ═══════════════════════════ -->
 <img src="assets/footer.svg" width="100%" alt="Build · Ship · Repeat" />
