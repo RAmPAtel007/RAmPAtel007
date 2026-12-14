@@ -1,5 +1,5 @@
 <!-- ═══════════════════════════ ANIMATED HERO ═══════════════════════════ -->
-<a href="https://github.com/RAmPAtel007">
+<a href="https://rampatel.co.in">
   <img src="assets/hero.svg" width="100%" alt="Ram Patel — Full-Stack Developer · MERN + AI" />
 </a>
 
@@ -12,6 +12,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=RAmPAtel007&label=Profile%20views&color=6EC1E4&style=flat-square" alt="Profile views" />
+  <a href="https://rampatel.co.in"><img src="https://img.shields.io/badge/Portfolio-rampatel.co.in-C8F135?style=flat-square&logo=googlechrome&logoColor=black" alt="Portfolio — rampatel.co.in" /></a>
   <a href="https://www.linkedin.com/in/ram-patel-8a9346285"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:ram.patel.8610@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Based%20in-Indore,%20India-1f6feb?style=flat-square&logo=googlemaps&logoColor=white" alt="Location" />
@@ -26,6 +27,7 @@ I'm **Ram** — a Computer Science engineering student and full-stack developer 
 real-world problems into working software. I care about the **why** behind the code:
 clean architecture, thoughtful UX, and products that people can actually use.
 
+- 🌐 **Portfolio** — **[rampatel.co.in](https://rampatel.co.in)**: case studies, live builds and my resume in one place
 - 🔭 **Shipped** — two production SaaS products as a Full-Stack Developer Intern at **[ShipCube](https://shipcube.com)** (May–Nov 2026): **Clockie** (100+ active users, first paying customer) and the **Outreach Hub** (200,000+ emails sent)
 - 🧪 **Live builds** — [OneAtlas](https://oneatlas-silk.vercel.app), [Event Ticket Booking](https://event-ticket-booking-af80.onrender.com) and [Tokenwise](https://tokenwise-puce.vercel.app): full-stack prototypes you can click through, with tests and CI
 - 🧠 **Focused on** — backend architecture, REST API design, and applied AI (LLM-powered features)
@@ -250,6 +252,9 @@ event processing & service design.
 <p align="center"><img src="assets/title-connect.svg" width="620" alt="Let's Connect" /></p>
 
 <p align="center">
+  <a href="https://rampatel.co.in" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-rampatel.co.in-C8F135?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio — rampatel.co.in" />
+  </a>
   <a href="https://www.linkedin.com/in/ram-patel-8a9346285" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
