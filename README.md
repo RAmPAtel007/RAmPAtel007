@@ -79,6 +79,45 @@ classified into sales opportunities.
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
+<!-- ═══════════════════════════ OPEN SOURCE ═══════════════════════════ -->
+<p align="center"><img src="assets/title-opensource.svg" width="620" alt="Open Source" /></p>
+<p align="center"><i>Bugs I found and fixed in projects other people rely on</i></p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔍 [Optics Framework](https://github.com/mozarkai/optics-framework) &nbsp;<sub>`by Mozark`</sub>
+Self-healing **UI test automation** for Android, iOS, web and smart TV (600+ ★). I look for tests that
+**pass when they shouldn't**, then report the bug and fix it with a regression test.
+
+- 🔐 Kept secrets loaded from test data out of the debug logs ([#1998](https://github.com/mozarkai/optics-framework/pull/1998))
+- ⌨️ Made Chrome key presses fail on an unknown key, where they silently passed ([#2169](https://github.com/mozarkai/optics-framework/pull/2169))
+- 🌗 Showed that a step for "Night mode" could tap "Light mode"; the maintainer then removed the unsafe matching ([#2460](https://github.com/mozarkai/optics-framework/pull/2460))
+
+`Python` · `pytest` · `Selenium` · `Appium` · `pandas`
+
+<a href="https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3ARAmPAtel007+is%3Amerged"><img src="https://img.shields.io/github/issues-search/mozarkai/optics-framework?query=is%3Apr%20author%3ARAmPAtel007%20is%3Amerged&label=PRs%20merged&color=8957e5&style=flat-square" alt="Merged pull requests" /></a> <a href="https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3ARAmPAtel007+is%3Aopen"><img src="https://img.shields.io/github/issues-search/mozarkai/optics-framework?query=is%3Apr%20author%3ARAmPAtel007%20is%3Aopen&label=PRs%20in%20review&color=2ea44f&style=flat-square" alt="Pull requests in review" /></a> <a href="https://github.com/mozarkai/optics-framework/issues?q=is%3Aissue+author%3ARAmPAtel007"><img src="https://img.shields.io/github/issues-search/mozarkai/optics-framework?query=is%3Aissue%20author%3ARAmPAtel007&label=issues%20reported&color=1f6feb&style=flat-square" alt="Issues reported" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🛒 [Medusa](https://github.com/medusajs/medusa) &nbsp;<sub>`merged`</sub>
+The open-source **commerce platform** (37k+ ★). In the admin dashboard, choosing "Newest first" sorted the
+oldest first, and the other way round.
+
+- 🔁 Traced it to two swapped labels and corrected them across **34 language files** ([#17229](https://github.com/medusajs/medusa/pull/17229))
+
+`TypeScript` · `React` · `i18n`
+
+[**`✓ Merged PR`**](https://github.com/medusajs/medusa/pull/17229) · [**`🐞 Issue`**](https://github.com/medusajs/medusa/issues/17228)
+
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
 <!-- ═══════════════════════════ FEATURED PROJECTS ═══════════════════════════ -->
 <p align="center"><img src="assets/title-projects.svg" width="620" alt="Featured Projects" /></p>
 <p align="center"><i>Live builds, personal projects & hackathon work</i></p>
